@@ -3,12 +3,155 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Personal Website</title>
+  <meta name="description" content="Emma Nogué, doctoral researcher in theoretical quantum physics at King’s College London. Research, education and selected work.">
+  <title>Emma Nogué | Research &amp; Résumé</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <main>
-    <h1>About me</h1>
-    <p>My site is live on GitHub Pages.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="./">Emma Nogué</a>
+      <nav aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#selected-work">Selected work</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="intro-title">
+      <div>
+        <h1 id="intro-title">Emma <em>Nogué</em></h1>
+        <p class="tagline">Theoretical quantum physics · Scientific computing</p>
+        <p class="intro">
+          I’m a doctoral researcher at King’s College London. I use
+          computational methods to study how interacting particles behave
+          in quantum materials and ultracold-atom experiments.
+        </p>
+        <div class="hero-links">
+          <a class="button" href="#selected-work">View selected work</a>
+          <a href="https://uk.linkedin.com/in/emma-nogu%C3%A9">LinkedIn</a>
+
+          <!-- Upload Emma-Nogue-CV.pdf and uncomment the link to add a PDF CV.
+          <a href="./Emma-Nogue-CV.pdf">View CV (PDF)</a>
+          -->
+        </div>
+      </div>
+
+      <div class="monogram" aria-hidden="true"><span>EN</span></div>
+    </section>
+
+    <section class="resume-section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div>
+        <article>
+          <h3>Doctoral researcher in theoretical quantum physics</h3>
+          <p><strong>King’s College London</strong> · London, UK</p>
+          <p>
+            My research has two strands. I use diagrammatic Monte Carlo
+            and combinatorial summation to study entropy in the SU(N)
+            Hubbard model, with applications to temperature measurements
+            in ultracold atoms. I also work on three-body Green’s function
+            methods for calculating spectra in strongly correlated materials.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume-section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="date">Doctoral study</p>
+          <div>
+            <h3>PhD in Theoretical Quantum Physics</h3>
+            <p class="organisation">King’s College London</p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="date">2020–2022</p>
+          <div>
+            <h3>Master’s in Fundamental Physics</h3>
+            <p class="organisation">Université Toulouse III – Paul Sabatier</p>
+            <p>Focus on quantum mechanics and condensed matter physics.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume-section" id="selected-work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="date">2026 · Talk</p>
+          <div>
+            <h3>Entropy in the SU(N) Hubbard Model</h3>
+            <p class="organisation">APS Global Physics Summit</p>
+            <p>
+              <a href="https://meetings-archive.aps.org/smt/2026/mar-p45/">
+                View the conference programme
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="date">2025 · Talk</p>
+          <div>
+            <h3>Three-body Green’s functions for strongly correlated materials</h3>
+            <p class="organisation">Young Researchers’ Meeting · SISSA, Trieste</p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="date">2023 · Paper</p>
+          <div>
+            <h3>ExoMol line lists – XLVII. Rovibronic spectrum of aluminium monochloride (AlCl)</h3>
+            <p class="organisation">Monthly Notices of the Royal Astronomical Society</p>
+            <p><a href="https://doi.org/10.1093/mnras/stac3757">Read the paper</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume-section" aria-labelledby="development-title">
+      <h2 id="development-title">Awards &amp; training</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="date">2026</p>
+          <div>
+            <h3>Summer Training Programme on Dual-Use Quantum Technologies</h3>
+            <p class="organisation">NATO Science &amp; Technology Organization · Delft</p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="date">2025</p>
+          <div>
+            <h3>Quality of Presentation Award</h3>
+            <p class="organisation">King’s College London · NMES Third-Year Research Competition</p>
+            <p>Awarded for the poster <em>How do you take a quantum temperature?</em></p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="date">2025</p>
+          <div>
+            <h3>IQM Quantum School Certificate</h3>
+            <p class="organisation">IQM Quantum Computers</p>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Emma Nogué · London, UK</span>
+      <a href="https://uk.linkedin.com/in/emma-nogu%C3%A9">LinkedIn</a>
+    </div>
+  </footer>
 </body>
 </html>
